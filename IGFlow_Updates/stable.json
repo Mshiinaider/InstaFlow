@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "channel": "stable",
+  "enabled": false,
+  "variants": {
+    "principal": {
+      "package": "com.instagram.android",
+      "release": null
+    },
+    "clone": {
+      "package": "com.instaflow.android",
+      "release": null
+    }
+  }
+}

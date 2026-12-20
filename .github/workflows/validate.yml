@@ -1,0 +1,17 @@
+name: Validar catálogos
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar manifests
+        run: python3 scripts/validate.py
+      - name: Testar validadores
+        run: python3 -m unittest discover -s tests

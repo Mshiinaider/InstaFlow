@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "services": {
+    "community_badges": false,
+    "fonts": false,
+    "ota": false
+  },
+  "refresh_seconds": 21600,
+  "default_channel": "stable",
+  "community_badge": {
+    "label": "Membro InstaFlow",
+    "style": "instaflow_community"
+  },
+  "paths": {
+    "verified": "IGFlow_Verified/IGFlow_verified.json",
+    "fonts": "IGFlow_Fonts/catalog.json",
+    "stable": "IGFlow_Updates/stable.json",
+    "beta": "IGFlow_Updates/beta.json"
+  }
+}
