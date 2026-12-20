@@ -33,3 +33,13 @@ Endpoints sugeridos, condicionados a acesso público autorizado, usam a base:
 https://raw.githubusercontent.com/Mshiinaider/InstaFlow/main/
 
 Leia IGFlow_Config/config.json primeiro. Consultas em segundo plano com TTL, timeout, limite de tamanho, cache atômico do último JSON válido. Não habilitar serviço se manifesto ausente, inválido ou não autorizado. Não enviar credenciais da conta do Instagram. IDs reais de pacote e assinatura devem ser conferidos localmente no APK. Aparência do selo: própria do InstaFlow e identificada como comunidade; nunca substituir selo oficial.
+
+## Gerador de manifesto candidato
+Use `scripts/prepare_ota.py` para evitar erros de versão, assinatura e hashes. Veja [PREPARAR_OTA.md](PREPARAR_OTA.md). O gerador não modifica o manifesto vigente nem ativa o OTA; publicar é uma etapa independente.
+
+## Preparar uma fonte autorizada
+O utilitário `scripts/prepare_font.py` calcula o SHA-256 e tamanho do arquivo local, verifica o cabeçalho SFNT e cria uma entrada de catálogo desativada, sem enviar o arquivo.
+
+    python scripts/prepare_font.py MinhaFonte.ttf --id minha-fonte --name "Minha fonte" --category font --url "https://github.com/Mshiinaider/InstaFlow/releases/download/fonts/MinhaFonte.ttf" --license "Licença/autorização verificável" --output fonte-candidata.json
+
+Use `--category emoji` para fontes de emoji. O cabeçalho sozinho não comprova compatibilidade ou licença. Antes de habilitar, valide o arquivo completo, confira a licença, baixe o asset de sua URL e compare o hash; teste a aplicação da fonte e sua restauração no Android.
