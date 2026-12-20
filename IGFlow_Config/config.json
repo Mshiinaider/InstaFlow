@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "services": {
-    "community_badges": false,
+    "community_badges": true,
     "fonts": false,
     "ota": false
   },
