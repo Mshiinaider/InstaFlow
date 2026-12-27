@@ -1,3 +1,42 @@
-InstaFlow V25 — atualização disponível para ARM64 (64 bits), nas edições Principal e Clone.
-ARMv7 (32 bits): em desenvolvimento.
-Download pelo site: https://instaflow.starnetrr.com/download.html
+InstaFlow V25 FIX R139 • 27/12/2026
+Principal e Clone • ARM64 (64 bits) • Android 9 ou superior
+Base 459.1.0.56.68
+
+O que mudou desde a V25 FIX DEV MOD (R134)
+
+Modo desenvolvedor
+O primeiro item abre o painel do Instagram. A busca de flags aceita nome ou código, e a engrenagem acompanha o coração no Feed após importar flags.
+
+Marcações
+O contador também aparece nos seus Stories. Nos reposts, ele reúne os perfis marcados no original e no compartilhamento, sem duplicatas, quando os dados estão disponíveis.
+
+Stories
+O espaço entre os círculos acompanha o tamanho das fotos. O desfoque preenche as faixas de cima e de baixo, e o painel de legenda se ajusta ao teclado.
+
+Barra de navegação
+A barra flutuante nativa oferece Glass leve opcional com transparência de 10% a 100% no Android 15 ou superior, em contas compatíveis.
+
+Direct e downloads
+A busca funciona com a Meta AI oculta. Os Instants têm seção própria e os downloads em lote mostram o progresso de cada arquivo.
+
+Feed e perfil
+Ocultar sugestões também remove “Encontrar pessoas” da bio. A opção de ocultar o rótulo de IA cobre mais telas do editor e do Feed, apenas no seu app.
+
+Selos e layouts
+A Principal e a Clone usam o mesmo catálogo para os selos locais, o layout da bio e as miniaturas 16:9 das contas habilitadas.
+
+Backup
+A importação aceita JSON de até 8 MiB ou ZIP de até 32 MiB com um arquivo de flags compatível, inclusive em subpastas.
+
+Outros ajustes
+
+• Para ver o contador, ative Stories → Interações → Visualizar marcações nos Stories. As marcações do Story anterior são limpas ao avançar. O contador tem espaço próprio ao lado do menu, inclusive quando a música tem um nome longo.
+• O desfoque no compartilhamento de posts e Reels tem um ajuste separado do preenchimento das bordas no visualizador.
+• Para abrir o Modo desenvolvedor, segure Início no Feed e selecione o primeiro item. Se a engrenagem estiver ausente, o mesmo gesto abre o menu do InstaFlow.
+• A reordenação da barra de navegação fica em Temas. Backup e restauração e Relatórios de erros ficam no menu inicial. O app reinicia ao sair completamente do menu.
+• O perfil reaplica o cabeçalho e as miniaturas ao voltar da lista de seguidores. A exibição dos selos locais foi revista na busca e em Recentes.
+• Ao segurar uma mídia compatível, a opção Salvar aparece no início da lista quando o download por toque longo está ativo.
+
+Para atualizar, escolha a mesma edição que você já usa.
+A versão de 32 bits continua em desenvolvimento.
+https://instaflow.starnetrr.com/download.html
