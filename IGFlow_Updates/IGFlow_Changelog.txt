@@ -1,0 +1,3 @@
+InstaFlow V25 — atualização disponível para ARM64 (64 bits), nas edições Principal e Clone.
+ARMv7 (32 bits): em desenvolvimento.
+Download pelo site: https://instaflow.starnetrr.com/download.html

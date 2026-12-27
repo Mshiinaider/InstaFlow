@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "facebook15",
+      "name": "Facebook 15.0",
+      "category": "emoji",
+      "filename": "Font_Emoji_Facebook_15_0.ttf",
+      "size_bytes": 38709064,
+      "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_Facebook_15_0.ttf",
+      "enabled": false,
+      "url": null,
+      "sha256": null,
+      "license": null,
+      "review": "license_and_integrity_pending"
+    },
+    {
+      "id": "noto15",
+      "name": "Noto 15.1",
+      "category": "emoji",
+      "filename": "Font_Emoji_NotoU_15_1.ttf",
+      "size_bytes": 10844120,
+      "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_NotoU_15_1.ttf",
+      "enabled": false,
+      "url": null,
+      "sha256": null,
+      "license": null,
+      "review": "license_and_integrity_pending"
+    },
+    {
+      "id": "oneui61",
+      "name": "One UI 6.1",
+      "category": "emoji",
+      "filename": "Font_Emoji_OneUI_6_1.ttf",
+      "size_bytes": 19876592,
+      "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_OneUI_6_1.ttf",
+      "enabled": false,
+      "url": null,
+      "sha256": null,
+      "license": null,
+      "review": "license_and_integrity_pending"
+    },
+    {
+      "id": "whatsapp",
+      "name": "WhatsApp",
+      "category": "emoji",
+      "filename": "Font_Emoji_WhatsApp.ttf",
+      "size_bytes": 29396288,
+      "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_WhatsApp.ttf",
+      "enabled": false,
+      "url": null,
+      "sha256": null,
+      "license": null,
+      "review": "license_and_integrity_pending"
+    },
+    {
+      "id": "ios174",
+      "name": "iOS 17.4",
+      "category": "emoji",
+      "filename": "Font_Emoji_iOS_17_4.ttf",
+      "size_bytes": 30792304,
+      "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_iOS_17_4.ttf",
+      "enabled": false,
+      "url": null,
+      "sha256": null,
+      "license": null,
+      "review": "license_and_integrity_pending"
+    },
+    {
+      "id": "swiftui15",
+      "name": "SwiftUI Flat 15",
+      "category": "emoji",
+      "filename": "Font_Emoji_SwiftUIFlat_15.ttf",
+      "size_bytes": 2,
+      "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_SwiftUIFlat_15.ttf",
+      "enabled": false,
+      "url": null,
+      "sha256": null,
+      "license": null,
+      "review": "incomplete_file"
+    }
+  ]
+}
