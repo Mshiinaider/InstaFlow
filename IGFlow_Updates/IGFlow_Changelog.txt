@@ -1,3 +1,29 @@
+InstaFlow V25 R139 • 29/12/2026
+Principal • ARMv7 (32 bits) • Android 8.0 ou superior
+Base Instagram 459.1.0.56.68 • 178,4 MB
+
+A V25 chegou aos aparelhos com suporte a aplicativos ARM de 32 bits (armeabi-v7a). Nesta arquitetura, a edição disponível é a Principal. Em 64 bits, a Principal e a Clone continuam disponíveis para Android 9 ou superior.
+
+Novidades da Principal de 32 bits
+
+• Reels e Perfil — Retome o vídeo de onde parou por até dez minutos na mesma sessão. Ao visitar o perfil pelo Reel, uma borda destaca a miniatura de origem quando ela está carregada.
+• Temas — O Monet oferece 12 paletas com prévia e um seletor de cor por RGB ou HEX nas contas habilitadas. As cores automáticas do sistema exigem Android 12 ou superior.
+• Stories — Escolha a fonte inicial de novos textos. Você também pode adicionar a fonte importada à lista do editor sem mudar a fonte inicial.
+• Direct — Personalize a fonte das conversas no seu aparelho. Os efeitos experimentais da câmera dos Instants dependem da conta. A opção de salvar a própria captura antes do envio está disponível apenas na versão de 64 bits.
+• Downloads — Nos Destaques, confira as prévias e escolha os itens que deseja salvar. No Direct, mantenha pressionada uma mídia permanente compatível e escolha Baixar mídia. Conteúdos temporários e de visualização única ficam de fora.
+• Feed — O ajuste de compatibilidade HDR ajuda a evitar mudanças de brilho entre telas em aparelhos compatíveis com Android 14 ou superior.
+• Links — No Android 12 ou superior, consulte quantos endereços estão associados ao InstaFlow e ajuste a abertura de links nas configurações do sistema.
+
+Para atualizar, mantenha a edição e a arquitetura instaladas. Antes de trocar de versão, guarde seus rascunhos e exporte as flags. A disponibilidade de algumas opções depende do aparelho e da conta.
+
+Download
+https://instaflow.starnetrr.com/download.html#armv7
+
+Diferenças entre 32 e 64 bits
+https://instaflow.starnetrr.com/wiki.html?arq=diff#wiki-results
+
+────────────────────
+
 InstaFlow V25 FIX • 27/12/2026
 Principal e Clone • ARM64 (64 bits) • Android 9 ou superior
 Base 459.1.0.56.68
@@ -38,5 +64,4 @@ Outros ajustes
 • Ao segurar uma mídia compatível, a opção Salvar aparece no início da lista quando o download por toque longo está ativo.
 
 Para atualizar, escolha a mesma edição que você já usa.
-A versão de 32 bits continua em desenvolvimento.
 https://instaflow.starnetrr.com/download.html
