@@ -3,7 +3,8 @@
   "services": {
     "community_badges": true,
     "fonts": false,
-    "ota": false
+    "ota": false,
+    "principal_master_features": true
   },
   "refresh_seconds": 21600,
   "default_channel": "stable",
