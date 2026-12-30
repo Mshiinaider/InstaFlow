@@ -16,16 +16,17 @@
     },
     {
       "id": "noto15",
-      "name": "Noto 15.1",
+      "name": "VSmart MFFM Emoji",
       "category": "emoji",
-      "filename": "Font_Emoji_NotoU_15_1.ttf",
+      "filename": "VSmart-MFFM-Emoji.ttf",
       "size_bytes": 10844120,
       "source_url": "https://raw.githubusercontent.com/BSEWAMODS/InstaFlow_Team/main/InstaFlow/IGFlow_Fonts/Font_Emoji_NotoU_15_1.ttf",
-      "enabled": false,
-      "url": null,
-      "sha256": null,
-      "license": null,
-      "review": "license_and_integrity_pending"
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/Mshiinaider/InstaFlow/main/IGFlow_Fonts/v1/files/ed133f9d8bfe3c4fb94bbe35e074317362d987f012058440baea35ab1e0f4310.ttf",
+      "sha256": "ed133f9d8bfe3c4fb94bbe35e074317362d987f012058440baea35ab1e0f4310",
+      "license": "OFL-1.1",
+      "review": "verified",
+      "license_url": "https://raw.githubusercontent.com/Mshiinaider/InstaFlow/main/IGFlow_Fonts/v1/licenses/740bd7798d3a78801edb1ef9b94dc2de55c0bcedc836a405fa5d60cbf857cee5.txt"
     },
     {
       "id": "oneui61",
