@@ -2,7 +2,7 @@
   "schema": 1,
   "services": {
     "community_badges": true,
-    "fonts": false,
+    "fonts": true,
     "ota": false,
     "principal_master_features": true,
     "admin_features": {
