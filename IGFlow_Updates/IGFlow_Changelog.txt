@@ -1,3 +1,24 @@
+InstaFlow v25 FIX Final • 31/12/2026
+Principal e Clone • ARM64 (64 bits) • Android 9 ou superior
+Base Instagram 459.1.0.56.68
+
+• Feed — Agora você pode desligar a reprodução automática de vídeos.
+• Direct — Ative a Nova DM nas contas compatíveis.
+• Navegação — Escolha as abas e a tela inicial. Salvos agora fica alinhado aos demais ícones.
+• Glass — Ajustamos a animação da barra ao rolar e o efeito nas janelas do menu.
+• Fontes e emojis — Baixe e teste antes de aplicar no Android 10 ou superior.
+• Clone — O ícone laranja voltou. Ajustamos o gerenciamento de contas para reduzir os fechamentos antes do login.
+• Apoiadores — Quem faz doações recorrentes pode solicitar os cinco novos layouts da bio, a grade 16:9, o selo e o compartilhamento de Stories no Status do WhatsApp.
+• Ativação — Abra o menu do app, toque em Ativar e confirme abaixo do vídeo. Assistir é opcional.
+
+Para atualizar, instale por cima da mesma edição de 64 bits. A versão de 32 bits continua a mesma.
+
+Download
+https://instaflow.starnetrr.com/download.html
+
+Wiki com 156 guias visuais
+https://instaflow.starnetrr.com/wiki.html#wiki
+
 InstaFlow V25 R139 • 29/12/2026
 Principal • ARMv7 (32 bits) • Android 8.0 ou superior
 Base Instagram 459.1.0.56.68 • 178,4 MB
