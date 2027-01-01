@@ -64,6 +64,14 @@
           "badges": true,
           "principal": "1b8799fff35a306de86a62990c114ba2443e0ab2cd27221b3487343c1a71be96",
           "clone": "f0a1474732a6966111539505adc3a3c4643032fc4bb35aa5c41cc3b527773731"
+        },
+        "a3fba83c3e50d57219e6a5576a77cf7abf2110240d0bd014baa1773d847eb597": {
+          "stories": true,
+          "badges": false
+        },
+        "15bcbcfe2e9b634874ad8966604bcd17d65ee2b28053091f54413a53a7c496ea": {
+          "stories": true,
+          "badges": false
         }
       },
       "revoked": []
