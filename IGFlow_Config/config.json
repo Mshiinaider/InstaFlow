@@ -72,6 +72,10 @@
         "15bcbcfe2e9b634874ad8966604bcd17d65ee2b28053091f54413a53a7c496ea": {
           "stories": true,
           "badges": false
+        },
+        "7959ec84e53f76ab16fad389940693a490746b74293657d39bc520c668ce20d3": {
+          "badges": false,
+          "stories": true
         }
       },
       "revoked": []
