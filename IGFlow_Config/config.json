@@ -79,7 +79,8 @@
         }
       },
       "revoked": []
-    }
+    },
+    "menu_access_v1": "MEUCIQDTfCl/PXerq4Q9sugw7fQNBO3H7K9D5OwOcSNt8e62qwIgWzrEGG3OGUGoXxIAHXbY/4wLJn7znmwapAT7bxnGJdA=.SUZNRU5VMQk0NTkuMS4wLjU2LjY4LXIxMDkJMTc5ODkwNDIzMgkxNzk4OTA0MTcyCTE4MTQ0NTYxNzIKM2NmOWExMWYyYjhkNzM5ZDFmOGY3MWI2YTM4YWZiNDVjMTg4MzBlOGUxYWE3NjM3MmJkNTlhYWZmNWU0MzdlNQlib3RoCg=="
   },
   "refresh_seconds": 21600,
   "default_channel": "stable",
